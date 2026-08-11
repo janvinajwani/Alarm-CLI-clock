@@ -1,0 +1,2 @@
+[console_scripts]
+alarmclock = alarmclock.cli:main

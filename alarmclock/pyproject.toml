@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alarmclock"
+version = "0.1.0"
+description = "A terminal alarm clock CLI."
+requires-python = ">=3.11"
+dependencies = [
+    "tzdata; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+alarmclock = "alarmclock.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["alarmclock*"]
